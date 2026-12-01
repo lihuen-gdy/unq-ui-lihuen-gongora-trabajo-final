@@ -1,10 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 
-/**
- * Cuenta regresiva en segundos.
- * Arranca cuando `isRunning` es true y vuelve a empezar cada vez que cambia `resetKey`.
- * Al llegar a 0 llama a `onExpire` una sola vez.
- */
 export function useCountdown({ duration, isRunning, resetKey, onExpire }) {
   const [secondsLeft, setSecondsLeft] = useState(duration);
   const onExpireRef = useRef(onExpire);

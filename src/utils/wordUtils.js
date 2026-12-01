@@ -6,7 +6,6 @@ const removeAccents = (text) => text.normalize('NFD').replace(/[\u0300-\u036f]/g
 
 export const sanitizeWord = (rawWord) => rawWord.trim().toLowerCase();
 
-/** Minúsculas y sin tildes/diéresis, pero conservando la ñ como letra propia. */
 export const normalizeWord = (word) =>
   sanitizeWord(word).split('ñ').map(removeAccents).join('ñ');
 
@@ -14,13 +13,8 @@ export const getFirstLetter = (word) => normalizeWord(word).charAt(0);
 
 export const getLastLetter = (word) => normalizeWord(word).slice(-1);
 
-/** Cada letra vale 1 punto. */
 export const calculateScore = (word) => normalizeWord(word).length;
 
-/**
- * Chequea las reglas que se pueden resolver sin la API.
- * Devuelve null si la palabra las cumple, o el motivo del rechazo.
- */
 export function findRuleViolation(rawWord, chain) {
   const word = sanitizeWord(rawWord);
   if (!word) return { reason: REJECTION_REASON.EMPTY };
