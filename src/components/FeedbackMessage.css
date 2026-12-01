@@ -5,8 +5,8 @@
 .feedback__text {
   padding: 0.7rem 1rem;
   background: var(--danger-soft);
-  border-left: 4px solid var(--danger);
-  border-radius: 8px;
+  border: 1px solid var(--danger);
+  border-radius: 4px;
   color: var(--danger);
   font-weight: 500;
 }
