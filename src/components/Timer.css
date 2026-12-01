@@ -5,7 +5,7 @@
   padding: 1rem 1.25rem;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 4px;
 }
 
 .timer__label {
@@ -32,13 +32,13 @@
   margin-top: 0.4rem;
   overflow: hidden;
   background: var(--paper);
-  border-radius: 999px;
+  border-radius: 2px;
 }
 
 .timer__bar {
   height: 100%;
   background: var(--link);
-  border-radius: 999px;
+  border-radius: 2px;
   transition: width 1s linear;
 }
 

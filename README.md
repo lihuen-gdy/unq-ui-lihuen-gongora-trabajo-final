@@ -22,7 +22,7 @@ Extras incluidos: interfaz responsive, posibilidad de jugar varias partidas y ra
 ## Cómo descargar e instalar
 
 ```bash
-git clone https://github.com/<tu-usuario>/unq-ui-<nombre-apellido>-trabajo-final.git
+git clone https://github.com/<lihuen-gdy>/unq-ui-<lihuen-gongora>-trabajo-final.git
 cd unq-ui-<nombre-apellido>-trabajo-final
 npm install
 ```

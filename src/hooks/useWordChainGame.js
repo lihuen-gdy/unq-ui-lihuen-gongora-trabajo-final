@@ -142,8 +142,9 @@ export function useWordChainGame({ onGameEnd } = {}) {
 
         dispatch({ type: ACTION.WORD_ACCEPTED, word, points: calculateScore(word) });
         return true;
-      } catch {
+      } catch (error) {
         if (!controller.signal.aborted) {
+          console.error('No se pudo validar la palabra con la API:', error);
           dispatch({
             type: ACTION.WORD_REJECTED,
             feedback: buildFeedback(REJECTION_REASON.NETWORK),

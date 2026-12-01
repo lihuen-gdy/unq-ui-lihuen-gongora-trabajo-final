@@ -27,7 +27,7 @@
   padding: 1rem 1.25rem;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 4px;
 }
 
 .over__stat dt {
@@ -45,7 +45,7 @@
 .over__badge {
   padding: 0.75rem 1rem;
   background: var(--link-soft);
-  border-radius: 12px;
+  border-radius: 4px;
   color: var(--link-strong);
   font-weight: 700;
 }
