@@ -1,0 +1,18 @@
+.game__hud {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.game__input {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .game__hud {
+    grid-template-columns: 1fr;
+  }
+}

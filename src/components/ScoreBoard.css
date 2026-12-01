@@ -1,0 +1,30 @@
+.score-board {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.score-board__item {
+  display: flex;
+  flex: 1;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  min-width: 6.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.score-board__item dt {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.score-board__item dd {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}

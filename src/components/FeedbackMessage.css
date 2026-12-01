@@ -1,0 +1,12 @@
+.feedback {
+  min-height: 3rem;
+}
+
+.feedback__text {
+  padding: 0.7rem 1rem;
+  background: var(--danger-soft);
+  border-left: 4px solid var(--danger);
+  border-radius: 8px;
+  color: var(--danger);
+  font-weight: 500;
+}

@@ -1,0 +1,55 @@
+.timer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.timer__label {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.timer__value {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.timer__unit {
+  color: var(--ink-soft);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.timer__track {
+  height: 8px;
+  margin-top: 0.4rem;
+  overflow: hidden;
+  background: var(--paper);
+  border-radius: 999px;
+}
+
+.timer__bar {
+  height: 100%;
+  background: var(--link);
+  border-radius: 999px;
+  transition: width 1s linear;
+}
+
+.timer--urgent {
+  border-color: var(--danger);
+}
+
+.timer--urgent .timer__value {
+  color: var(--danger);
+}
+
+.timer--urgent .timer__bar {
+  background: var(--danger);
+}

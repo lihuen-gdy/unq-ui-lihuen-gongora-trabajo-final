@@ -1,0 +1,49 @@
+.leaderboard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.leaderboard__title {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.leaderboard__empty {
+  color: var(--ink-soft);
+}
+
+.leaderboard__scroll {
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.leaderboard__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.leaderboard__table th,
+.leaderboard__table td {
+  padding: 0.65rem 1rem;
+  text-align: left;
+}
+
+.leaderboard__table th {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.leaderboard__table tbody tr {
+  border-top: 1px solid var(--line);
+}
+
+.leaderboard__table tbody tr.leaderboard__row--current {
+  background: var(--link-soft);
+  color: var(--link-strong);
+  font-weight: 700;
+}

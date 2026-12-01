@@ -1,0 +1,47 @@
+.word-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.word-form__label {
+  font-weight: 500;
+}
+
+.word-form__letter {
+  display: inline-block;
+  padding: 0 0.4em;
+  background: var(--link-soft);
+  border-radius: 6px;
+  color: var(--link-strong);
+  font-family: var(--font-display);
+  font-size: 1.25em;
+  font-weight: 800;
+}
+
+.word-form__row {
+  display: flex;
+  gap: 0.6rem;
+}
+
+.word-form__input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.8rem 1rem;
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: 12px;
+  color: var(--ink);
+  font-size: 1.2rem;
+}
+
+.word-form__input:focus {
+  border-color: var(--link);
+  outline: none;
+}
+
+@media (max-width: 420px) {
+  .word-form__row {
+    flex-direction: column;
+  }
+}

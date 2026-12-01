@@ -1,0 +1,61 @@
+.word-chain {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  max-height: 22rem;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+}
+
+.word-chain__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0.5rem 0.4rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  animation: link-in 0.25s ease-out;
+}
+
+.word-chain__word {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.word-chain__joint {
+  padding: 0 0.15em;
+  background: var(--link-soft);
+  border-radius: 6px;
+  color: var(--link-strong);
+  font-weight: 800;
+}
+
+.word-chain__points {
+  padding: 0.1rem 0.5rem;
+  background: var(--paper);
+  border-radius: 999px;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.word-chain__empty {
+  padding: 1rem;
+  border: 2px dashed var(--line);
+  border-radius: 16px;
+  color: var(--ink-soft);
+}
+
+@keyframes link-in {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
